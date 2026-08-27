@@ -1,0 +1,22 @@
+# Environments
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Testing & Logs
+.pytest_cache/
+*.log
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Sensitive / Personal test CVs (keep samples/ only)
+Aya_Elkanit_CV.docx
+*.pdf.tmp

@@ -1,0 +1,22 @@
+Nous recherchons un(e) Ingénieur(e) Cloud Security & Data Protection (H/F) - CDI ou Alternance.
+
+Contexte :
+Au sein de notre équipe Cybersécurité et Cloud, vous participerez activement à la sécurisation des infrastructures cloud et à la protection des données sensibles.
+
+Missions principales :
+- Déployer et administrer des solutions de Data Loss Prevention (DLP) notamment Microsoft Purview
+- Participer à la sécurisation des environnements Cloud multi-providers (AWS, Azure, GCP)
+- Automatiser les déploiements d'infrastructures avec Terraform, Docker et Kubernetes
+- Assurer le suivi et la mise en place de pipelines CI/CD sécurisés
+- Réaliser des analyses de risques et concevoir des tableaux de bord Power BI pour le suivi des incidents de sécurité
+- Participer à la gouvernance et à la classification des données
+
+Profil recherché :
+- Titulaire ou en cours d'obtention d'un Diplôme d'Ingénieur ou d'un Master en Cybersécurité / Informatique (Bac+5)
+- Première expérience (stage, alternance ou projet) en cybersécurité ou administration cloud
+- Maîtrise impérative de Microsoft Purview, DLP, Cloud Security, Docker, Kubernetes, Linux
+- Bonne maîtrise d'AWS ou Azure et de Terraform
+- Connaissance de Python et Power BI
+- Un niveau d'anglais courant est exigé
+- Esprit d'équipe, curiosité et proactivité
+

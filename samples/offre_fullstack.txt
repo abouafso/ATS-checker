@@ -1,0 +1,14 @@
+Nous recherchons un Développeur Full Stack Python / React (H/F).
+
+Missions :
+- Concevoir et développer des API performantes avec FastAPI ou Django
+- Développer des interfaces modernes et réactives sous React / TypeScript
+- Mettre en place des pipelines CI/CD avec Docker et GitHub Actions
+- Optimiser les requêtes PostgreSQL et gérer le cache Redis
+- Travailler en méthodologie Agile / Scrum avec l'équipe produit
+
+Profil recherché :
+- Au moins 3 ans d'expérience en développement web
+- Maîtrise de Python, React, PostgreSQL, Docker, Git
+- Connaissance de Kubernetes et AWS est un plus
+- Autonomie, esprit d'équipe et rigueur technique
